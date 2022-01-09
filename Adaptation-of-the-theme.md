@@ -14,3 +14,8 @@ A button is available on the top navigation bar to control the appearance of a n
 {% endif %}
 ```
 The Nav button does not appear unless `nav_button: true` appears in the page's front matter.   
+
+### Other topbar navigation items
+The search box is also defined in [_includes/topnav.html](../blob/main/_includes/topnav.html).
+
+Other items in the top navigation bar are defined in [_data/topnav.yml](../blob/main/_data/topnav.yml).
