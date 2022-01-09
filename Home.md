@@ -3,6 +3,6 @@ This wiki has information about the pages hosted under apmp-dxfg/apmp-dxfg.githu
 
 The domain name [https://apmp-dxfg.org](https://apmp-dxfg.org) is mapped to those github pages.
 
-The website theme is called [documentation](https://github.com/tomjoht/documentation-theme-jekyll), it is available on github without charge.
+The theme used for the website is called [documentation](https://github.com/tomjoht/documentation-theme-jekyll). It is available on github without charge. The distribution is self-documenting and is very good. It is also available at [https://idratherbewriting.com/documentation-theme-jekyll](https://idratherbewriting.com/documentation-theme-jekyll).
  
 
