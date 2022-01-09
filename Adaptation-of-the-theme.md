@@ -66,9 +66,16 @@ Create the file [_includes/mathjax.html](../blob/main/_includes/mathjax.html)
 
 Also add these lines to [_includes/head.html](../blob/main/_includes/head.html): 
 ```HTML
-    {% if page.mathjax %}
-        {% include mathjax.html %}
-    {% endif %}
+{% if page.mathjax %}
+  {% include mathjax.html %}
 {% endif %}
 ```
 This will allow the front matter to control when mathjax is used. When you would like mathjax support, add `usemathjax: true` to the fron matter of the page. 
+
+### Using mathjax 
+
+- The inline formula is between $ ... $.
+- The display formula is between $$ ... $$.
+- You can use the math envrionment directly, for example, \\begin{equation}...\\end{equation} or \\begin{align}...\\end{align}.
+- Whenever in the inline math or display math, the star character * must be escaped.
+- In the multi-lines display math, the line break symbol double-backslash \\\\ should be escaped, i.e., use four backslash \\\\\\\\.
