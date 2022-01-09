@@ -24,3 +24,51 @@ Other items in the top navigation bar are defined in [_data/topnav.yml](../blob/
 The config file [_config.yml](../blob/main/_config.yml) must be set up initially according to the instructions given in the documentation theme.
 
 In addition, the defaults for a `page` layout were changed so that the in-page contents and side-bar navigation does not appear by default.
+
+## Support for mathematical formulae
+Add the following lines to [_config.yml](../blob/main/_config.yml): 
+```
+# Build settings
+markdown: kramdown
+```
+
+Add these lines to [_includes/head.html](../blob/main/_includes/head.html):
+```HTML
+<!-- for mathjax support -->
+{% if page.usemathjax %}
+  <script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+      TeX: { equationNumbers: { autoNumber: "AMS" } }
+    });
+  </script>
+<script type="text/javascript" async src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+{% endif %}
+```
+
+Create the file [_includes/mathjax.html](../blob/main/_includes/mathjax.html) 
+```HTML
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    TeX: {
+      equationNumbers: {
+        autoNumber: "AMS"
+      }
+    },
+      tex2jax: {
+        inlineMath: [ ['$','$'], ['\\(', '\\)'] ],
+        displayMath: [ ['$$','$$'] ],
+        processEscapes: true,
+      }
+  });
+</script>
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+```
+
+Also add these lines to [_includes/head.html](../blob/main/_includes/head.html): 
+```HTML
+    {% if page.mathjax %}
+        {% include mathjax.html %}
+    {% endif %}
+{% endif %}
+```
+This will allow the front matter to control when mathjax is used. When you would like mathjax support, add `usemathjax: true` to the fron matter of the page. 
