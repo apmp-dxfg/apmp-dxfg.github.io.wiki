@@ -20,7 +20,7 @@ The search box is also defined in [_includes/topnav.html](../blob/main/_includes
 
 Other items in the top navigation bar are defined in [_data/topnav.yml](../blob/main/_data/topnav.yml).
 
-## The comfig file
+## The config file
 The config file [_config.yml](../blob/main/_config.yml) must be set up initially according to the instructions given in the documentation theme.
 
 In addition, the defaults for a `page` layout were changed so that the in-page contents and side-bar navigation does not appear by default.
