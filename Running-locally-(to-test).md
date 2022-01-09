@@ -28,3 +28,5 @@ The server address is then
 `http://127.0.0.1:4000/apmp-dxfg.github.io/`
 
 (which is not the one shown in the documentation). Paste this into your browser to view the site.
+
+**NOTE:** A local `_site` folder will be created when rendering the site locally, but these files are not part of the repository (so don't add them!).
